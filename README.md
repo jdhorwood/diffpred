@@ -1,5 +1,16 @@
 # Diffpred
 
+This code accompanies the paper _Improving molecular property prediction with score-based diffusion models_, found [here](https://www.nature.com/articles/s41467-026-79240-y).
+
+If you use our code for your work, please cite both the code (using the repo's citation) and the paper as
+
+```
+Horwood, J., Oglic, D. & Hernández-Lobato, J.M.
+Improving molecular property prediction with score-based diffusion models.
+Nat Commun (2026). https://doi.org/10.1038/s41467-026-79240-y
+```
+
+
 ## Installation
 0. We use uv for installation. If not already installed, this needs to by installed first via `curl -LsSf https://astral.sh/uv/install.sh | sh`.
 1. Build the project environment with `uv sync`.
